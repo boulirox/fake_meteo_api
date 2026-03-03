@@ -1,0 +1,1 @@
+forever start -a -o output.log -e erreurs.log app.js     #https://www.npmjs.com/package/forever
